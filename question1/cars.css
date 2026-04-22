@@ -1,0 +1,70 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+    body {
+      font-family: Georgia, serif;
+      background-color: #f5f0e8;
+      color: #2c2c2c;
+      max-width: 600px;
+      margin: 40px auto;
+      padding: 20px;
+      border: 3px solid palevioletred;
+    }
+ 
+    h1 {
+      text-align: center;
+      color: palevioletred;
+      font-size: 2em;
+      padding-bottom: 10px;
+    }
+ 
+    h2 {
+      color: palevioletred;
+    }
+ 
+    #car-info {
+      background-color: #fff8ec;
+      padding: 15px;
+      border: 1px solid palevioletred;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+ 
+    #car-img {
+      width: 100%;
+      max-width: 500px;
+      height: 250px;
+      object-fit: cover;
+      margin-top: 10px;
+      border: 2px solid palevioletred;
+    }
+ 
+    #car-img.hidden {
+      display: none;
+    }
+ 
+    #guess-ui {
+      margin-bottom: 20px;
+    }
+ 
+    #make-list {
+      padding: 6px;
+      font-size: 1em;
+      margin-left: 5px;
+    }
+ 
+    #guess-btn {
+      margin-left: 10px;
+      padding: 7px 16px;
+      font-size: 1em;
+      background-color: palevioletred;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+ 
+ 
+ 

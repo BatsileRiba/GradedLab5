@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Mr. Surname Blender</title>
+    <link rel="stylesheet" type="text/css" href="blendingSurnames.css" />
+    <script type="text/javascript" src="blendingSurnames.js"></script>
+
+</head>
+<body>
+
+    <h1>Mr. Surname Blender</h1>
+
+    <div>
+        <span>Surname:</span>
+        <input id="surname" type="text" size="20" />
+    </div>
+
+    <div>
+        <span>Font:</span>
+        <select id="font">
+            <option>Arial</option>
+            <option>Comic Sans MS</option>
+            <option>Times New Roman</option>
+            <option>Verdana</option>
+        </select>
+    </div>
+
+    <div>
+        <span>Position:</span>
+        <input id="sequential" name="pos" type="radio" value="seq" checked="checked" /> Sequential
+        <input id="random" name="pos" type="radio" value="rand" /> Random
+        <input id="reverse" name="pos" type="radio" value="rev" /> Reverse
+    </div>
+
+    <div>
+        <span>Color:</span>
+        <select id="color-pick">
+            <option value="black">Black</option>
+            <option value="red">Red</option>
+            <option value="blue">Blue</option>
+            <option value="green">Green</option>
+        </select>
+    </div>
+
+    <div>
+        <span>Font Size:</span>
+        <input id="font-size" type="number" placeholder="font size" value="16" />
+    </div>
+
+    <div>
+        <span>Letter Spacing:</span>
+        <input id="spacing-slider" type="range" min="0" max="20" value="0" />
+    </div>
+
+    <div>
+        <span>Letter Size:</span>
+        <input id="size-slider" type="range" min="8" max="60" value="16" />
+    </div>
+
+    <button id="apply-btn">Apply Style</button>
+    <button id="blend-btn">Blend Now</button>
+
+    <div id="output"></div>
+
+</body>
+</html>
